@@ -1,0 +1,1 @@
+* To change the load order of JavaScript files: rename the module controller to `_module.js` instead of its default name. If a component has subfolders, you can create a '_module' folder in the root of the component and place the controller there (example: docWiki).
